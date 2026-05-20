@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "avaliaçao-2005/1.0.0": {
+        "runtime": {
+          "avaliaçao-2005.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "avaliaçao-2005/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
